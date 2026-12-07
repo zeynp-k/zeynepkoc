@@ -4,6 +4,10 @@ title: "AI in Our Daily Lives: Are We Using It Too Much?"
 date: 2026-12-07
 ---
 
+# AI in Our Daily Lives: Are We Using It Too Much?
+
+<span style="color: gray; font-size: 0.9em;">Dec 7, 2026</span>
+
 AI became a part of our daily lives much faster than I expected. At first, it was just a helpful tool for quick summaries, new ideas, or checking a line of code. But before I knew it, I started using it for almost everything. It saves me a lot of time, especially with simple and everyday tasks.
 
 However, problems start when we use AI too much and let it do everything for us. If we always choose the easy way, we may lose our ability to think quickly and solve difficult problems on our own. Many students use AI just to finish their assignments faster. They miss the difficult parts of learning, where they actually improve their skills.
