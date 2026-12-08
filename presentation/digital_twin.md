@@ -5,7 +5,7 @@ If you are interested in Digital Twin technology, feel free to explore the prese
 
 * [Download / View Slides (PDF)](digital_twin.pdf)
 
-<iframe src="digital-twins.pdf" width="100%" height="600px" style="border: 1px solid #ccc;"></iframe>
+<iframe src="digital_twin.pdf" width="100%" height="600px" style="border: 1px solid #ccc;"></iframe>
 
 <div style="margin-top: 32px;"></div>
 
