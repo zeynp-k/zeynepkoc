@@ -1,4 +1,6 @@
 # Explore Digital Twin Technology
+<span style="color: gray; font-size: 0.9em;">Dec 8, 2026</span>
+
 If you are interested in Digital Twin technology, feel free to explore the presentation prepared by my team and me.
 ---
 ## Slides
